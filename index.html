@@ -48,7 +48,7 @@
       
       <div class="glass-card">
         <p class="lead">
-          Machine Learning Engineer with 4 years of experience across academia and industry, specializing in applied R&D, data science, and the performance optimization of LLMs and Agentic AI. My work spans building end-to-end ML pipelines, benchmarking LLMs on cost-latency-accuracy trade-offs, and profiling hardware-level compute bottlenecks. I focus on aligning models and developing trade-off-aware agentic workflows to build highly efficient, scalable AI systems.
+          Machine Learning Engineer and Researcher with 4 years across academia and industry and 4 peer-reviewed publications. My background spans both theoretical and applied NLP, where I design and adapt transformer and sequential architectures for targeted domains, such as recommender systems and software engineering. I am also experienced in building end-to-end LLM pipelines, from large-scale data curation and model alignment to agentic workflows and hardware-aware inference benchmarking and optimization.
         </p>
         
         <div class="social-icons">
@@ -74,7 +74,7 @@
             <div class="tags-container">
               <span class="tag">Python</span>
               <span class="tag">C#</span>
-              <span class="tag">Javascript</span>
+              <span class="tag">JavaScript</span>
               <span class="tag">SQL</span>
             </div>
           </div>
@@ -92,17 +92,6 @@
               <span class="tag">Git</span>
             </div>
           </div>
-          
-          <div class="skill-category">
-            <h3>Research & Strategy</h3>
-            <div class="tags-container">
-              <span class="tag">Qualitative Research</span>
-              <span class="tag">Survey Design</span>
-              <span class="tag">Customer Discovery</span>
-              <span class="tag">Business Modeling</span>
-              <span class="tag">AI Commercialization</span>
-            </div>
-          </div>
         </div>
       </div>
     </section>
@@ -116,32 +105,47 @@
           <div class="experience-header">
             <div class="experience-title">
               <h3>Graduate Research Assistant</h3>
-              <h4>SMART Lab, Dalhousie University (Nova Scotia, Canada) - Advisor: Tushar Sharma</h4>
+              <h4>SMART Lab, Dalhousie University (Nova Scotia, Canada) - Advisor: Prof. Tushar Sharma</h4>
             </div>
             <div class="experience-date">Jan 2025 – Present</div>
           </div>
           <div class="experience-content">
-            <ul>
-              <li><strong>LLMs Performance Benchmarking <a href="https://github.com/SMART-Dal/LLM-Sustainability-Rater" class="pub-link" style="padding:0.1rem 0.4rem; font-size:0.75rem;"><i class="fab fa-github"></i> Code</a>:</strong> Developed two novel, robust, and fair Multi-Criteria Decision Making (MCDM) methods with less than 5% performance variation under severe noise conditions. Evaluated 22 LLMs on performance and throughput trade-offs on the LiveCodeBench and CodeXGLUE benchmarks. Investigated advanced serving techniques (continuous batching, speculative decoding) to maximize GPU utilization.</li>
-              <li><strong>Code Inefficiencies Detection <a href="https://arxiv.org/abs/2604.04809" class="pub-link" style="padding:0.1rem 0.4rem; font-size:0.75rem;"><i class="fa-solid fa-link"></i> Paper</a>:</strong> Created a taxonomy of inefficiency patterns in code, curated a high-quality dataset of 3,000 code pairs, and developed an agentic pipeline using a frontier LLM with dynamic context retrieval achieving 94% accuracy.</li>
-              <li><strong>Meta-Data Aware Movie Recommender <a href="https://github.com/mjavadmt/metadata_driven_recsys" class="pub-link" style="padding:0.1rem 0.4rem; font-size:0.75rem;"><i class="fab fa-github"></i> Code</a>:</strong> Devised an end-to-end modified GPT-based recommender system fusing textual metadata with user interaction sequences via multi-task learning and LoRA fine-tuning. Improved genre-awareness F1-score by 37% and boosted overall recommendation accuracy (NDCG) by up to 5%.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="experience-item">
-          <div class="experience-header">
-            <div class="experience-title">
-              <h3>R&D Analyst</h3>
-              <h4>Lab2Market Canada</h4>
+            <div class="project-block">
+              <div class="project-heading">
+                <span>LLMs Performance and Energy Benchmarking</span>
+                <a href="https://github.com/SMART-Dal/LLM-Sustainability-Rater" class="pub-link pub-link-sm"><i class="fab fa-github"></i> Code</a>
+              </div>
+              <ul>
+                <li>Developed two novel, robust, and fair Multi-Criteria Decision Making (MCDM) methods with less than <strong>5%</strong> performance variation under severe noise conditions to unify accuracy and efficiency of the LLMs. Unlike static combination approaches, the methods dynamically learn trade-offs.</li>
+                <li>Benchmarked and profiled <strong>22</strong> LLMs and their quantized variants, evaluating performance–throughput–energy trade-offs on the LiveCodeBench and CodeXGLUE benchmarks using Hugging Face and vLLM.</li>
+                <li>Profiled GPU utilization and power draw across small and large LLMs, studying atypical behavior across transformer architectures, bottlenecks in the prefill and decode stages, and efficient serving techniques such as continuous batching.</li>
+              </ul>
             </div>
-            <div class="experience-date">Sep 2025 – Dec 2025</div>
-          </div>
-          <div class="experience-content">
-            <ul>
-              <li>Conducted R&D and 80+ user interviews to evaluate technical solutions optimizing the cost-accuracy-latency trade-off in AI-based products.</li>
-              <li>Validated 20 architectural hypotheses with stakeholders ranging from CXOs to developers, shaping novel value propositions for highly efficient and privacy-preserving Agentic AI systems handling sensitive data.</li>
-            </ul>
+
+            <div class="project-block">
+              <div class="project-heading">
+                <span>Detecting and Refactoring Code Inefficiencies Using LLMs</span>
+                <a href="https://github.com/SMART-Dal/Energy-Smell-Detection-with-Agents-Skills" class="pub-link pub-link-sm"><i class="fab fa-github"></i> Agent Skills</a>
+                <a href="https://github.com/SMART-Dal/Energy-Smells" class="pub-link pub-link-sm"><i class="fab fa-github"></i> Taxonomy</a>
+              </div>
+              <ul>
+                <li>Created a taxonomy of <strong>65</strong> inefficiency patterns in code and curated a high-quality dataset of <strong>3,000</strong> efficient/inefficient code pairs, profiling time, energy, and memory consumption along with reasoning traces to enable downstream RL training.</li>
+                <li>Developed an agentic pipeline using a frontier LLM with dynamic context retrieval, achieving <strong>94%</strong> accuracy in identifying inefficiencies within arbitrary code snippets.</li>
+                <li>Engineered a hybrid static-agentic refactoring pipeline, pairing a custom <strong>40-rule AST analyzer</strong> and modular Agent Skills to guide an autonomous coding agent in uncovering and refactoring repository-wide inefficiencies.</li>
+                <li>Built a verification pipeline with automated test input generation and runtime profiling to validate agents' actions and suggestions, optimizing performance and energy in <strong>68.6%</strong> of repairs with a <strong>24.9%</strong> median saving across repositories.</li>
+              </ul>
+            </div>
+
+            <div class="project-block">
+              <div class="project-heading">
+                <span>Meta-Data Aware Movie Recommender System</span>
+                <a href="https://github.com/mjavadmt/metadata_driven_recsys" class="pub-link pub-link-sm"><i class="fab fa-github"></i> Code</a>
+              </div>
+              <ul>
+                <li>Devised an end-to-end modified GPT-based recommender system fusing textual metadata with user interaction sequences via multi-task learning and LoRA fine-tuning.</li>
+                <li>Improved genre-awareness F1-score by <strong>37%</strong> and boosted overall recommendation accuracy (NDCG) by up to <strong>5%</strong> using a custom genre-filtering algorithm and a decoupled ranking neural network.</li>
+              </ul>
+            </div>
           </div>
         </div>
 
@@ -149,15 +153,31 @@
           <div class="experience-header">
             <div class="experience-title">
               <h3>Research Assistant</h3>
-              <h4>Iran University of Science Technology (Tehran, Iran) - Advisor: Sauleh Eetemadi</h4>
+              <h4>Iran University of Science and Technology (Tehran, Iran) - Advisor: Prof. Sauleh Eetemadi</h4>
             </div>
             <div class="experience-date">Jul 2021 – Jun 2024</div>
           </div>
           <div class="experience-content">
-            <ul>
-              <li><strong>Consensus on Machine Learning Models:</strong> Improved the predictive accuracy of traditional ML and ensemble models by developing a novel, interactive consensus approach, outperforming standard baselines.</li>
-              <li><strong>Long Corpus Personality Detection <a href="https://github.com/mjavadmt/PersonalityDetection" class="pub-link" style="padding:0.1rem 0.4rem; font-size:0.75rem;"><i class="fab fa-github"></i> Code</a>:</strong> Proposed a novel approach to classify long documents by leveraging two consecutive BERT models (Hierarchical BERT) to address transformer context limitations.</li>
-            </ul>
+            <div class="project-block">
+              <div class="project-heading">
+                <span>Consensus on Machine Learning Models</span>
+                <a href="https://link.springer.com/article/10.1007/s12065-024-00982-z" class="pub-link pub-link-sm"><i class="fa-solid fa-link"></i> Paper</a>
+              </div>
+              <ul>
+                <li>Improved the predictive accuracy of traditional machine learning and ensemble models by developing a novel, interactive consensus approach applicable to any supervised learning task.</li>
+                <li>Engineered a dynamic matrix for model convergence and implemented three distinct decision-making layers (soft consensus, hard consensus, and trust factor) to consistently outperform standard baselines.</li>
+              </ul>
+            </div>
+
+            <div class="project-block">
+              <div class="project-heading">
+                <span>Long Corpus Personality Detection</span>
+                <a href="https://github.com/mjavadmt/PersonalityDetection" class="pub-link pub-link-sm"><i class="fab fa-github"></i> Code</a>
+              </div>
+              <ul>
+                <li>Proposed a novel approach to classify long documents of arbitrary length by leveraging two consecutive BERT models (Hierarchical BERT) to address transformer context limitations while fine-tuning the full pipeline of weights.</li>
+              </ul>
+            </div>
           </div>
         </div>
 
@@ -167,12 +187,13 @@
               <h3>Data Scientist</h3>
               <h4>Dadmatech (Tehran, Iran)</h4>
             </div>
-            <div class="experience-date">Jun 2022 – Jan 2023</div>
+            <div class="experience-date">Apr 2022 – Oct 2022</div>
           </div>
           <div class="experience-content">
             <ul>
-              <li>Engineered automated ETL pipelines for Twitter, combining web crawling with regex-based text structuring. Developed a custom Django application for user data collection and management.</li>
-              <li>Built and optimized a comprehensive suite of machine learning solutions, progressing from classical algorithms to advanced neural networks and transfer learning.</li>
+              <li>Engineered automated ETL pipelines for Twitter, combining web crawling with regex-based text structuring.</li>
+              <li>Developed a custom Django application for user data collection and management.</li>
+              <li>Built and optimized a comprehensive suite of machine learning solutions, progressing from classical algorithms to advanced neural networks, transfer learning, and GPT-based language modeling.</li>
             </ul>
           </div>
         </div>
@@ -182,8 +203,17 @@
     <!-- Publications Section -->
     <section id="publications">
       <h2 class="section-title">Selected <span>Publications</span></h2>
-      
+
       <div class="glass-card">
+        <div class="pub-item">
+          <div class="pub-title">Identifying and Repairing Energy Smells with Agent Skills</div>
+          <div class="pub-authors">Mehditabar, M., Rajput, S., & Sharma, T.</div>
+          <div class="pub-venue">arXiv preprint arXiv:2611.23203, 2026.</div>
+          <div class="pub-links">
+            <a href="https://arxiv.org/pdf/2611.23203" class="pub-link">Paper</a>
+          </div>
+        </div>
+
         <div class="pub-item">
           <div class="pub-title">Watts This Smell: A Comprehensive Taxonomy of Software Energy Smells</div>
           <div class="pub-authors">Mehditabar, M., Rajput, S., & Sharma, T.</div>
@@ -214,10 +244,10 @@
         <div class="pub-item" style="margin-bottom: 0;">
           <div class="pub-title">MBTI Personality Prediction Approach on Persian Twitter</div>
           <div class="pub-authors">Fatehi, S., Anvarian, Z., Madani, Y., Mehditabar, M., & Eetemadi, S.</div>
-          <div class="pub-venue">WiNLP at EMNLP Workshop, 2022.</div>
+          <div class="pub-venue">WiNLP at EMNLP 2022 Workshop.</div>
           <div class="pub-links">
             <a href="https://www.winlp.org/wp-content/uploads/2022/11/28_Paper.pdf" class="pub-link">Paper</a>
-            <a href="https://drive.google.com/file/d/1-_DAhyvEgzxOPOChu0PgYq6CgAJ4p9xm/view" class="pub-link">Poster</a>
+            <a href="https://drive.google.com/file/d/1-_DAhyvEgzxOPOChu0PgYq6CgAJ4p9xm/view?usp=sharing" class="pub-link">Poster</a>
           </div>
         </div>
       </div>
@@ -283,11 +313,11 @@
               <h3>Dalhousie University</h3>
               <h4>Master of Computer Science (GPA: 4.3/4.3)</h4>
             </div>
-            <div class="experience-date">Jan 2025 – Present</div>
+            <div class="experience-date">Jan 2025 – Apr 2027 (Expected)</div>
           </div>
           <div class="experience-content">
             <ul>
-              <li>Supervisor: Prof. Tushar Sharma</li>
+              <li>Halifax, Nova Scotia, Canada · Supervisor: Prof. Tushar Sharma</li>
             </ul>
           </div>
         </div>
@@ -302,7 +332,7 @@
           </div>
           <div class="experience-content">
             <ul>
-              <li>Supervisor: Prof. Sauleh Eetemadi</li>
+              <li>Tehran, Iran · Supervisor: Prof. Sauleh Eetemadi</li>
             </ul>
           </div>
         </div>
@@ -329,13 +359,13 @@
         <div class="experience-item">
           <div class="experience-header">
             <div class="experience-title">
-              <h3>Winner, Lab2Market Industrial Proposal ($10,000)</h3>
+              <h3>Award for Cost-Efficient LLM Systems Proposal ($10,000)</h3>
             </div>
             <div class="experience-date">2025</div>
           </div>
           <div class="experience-content">
             <ul>
-              <li>Won an award for proposing a novel approach to reduce the cost of integrating generative AI for small and medium-sized enterprises.</li>
+              <li>Awarded for proposing a novel approach to building cost-efficient LLM systems.</li>
             </ul>
           </div>
         </div>

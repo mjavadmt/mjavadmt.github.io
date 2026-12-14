@@ -376,6 +376,36 @@ section {
   color: var(--accent-purple);
 }
 
+/* Project sub-blocks inside an experience entry */
+.project-block {
+  margin-bottom: 1.4rem;
+}
+
+.project-block:last-child {
+  margin-bottom: 0;
+}
+
+.project-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.6rem;
+}
+
+.project-block ul {
+  padding-left: 0.4rem;
+}
+
+.pub-link.pub-link-sm {
+  padding: 0.1rem 0.45rem;
+  font-size: 0.75rem;
+  font-weight: 400;
+  margin-right: 0;
+}
+
 /* Tags & Skills */
 .skills-grid {
   display: grid;
