@@ -390,9 +390,12 @@ section {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.4rem 0.6rem;
-  font-weight: 700;
-  font-size: 1.05rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
   color: var(--text-primary);
+  border-left: 3px solid var(--accent-purple);
+  padding-left: 0.7rem;
   margin-bottom: 0.6rem;
 }
 
