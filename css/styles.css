@@ -390,7 +390,8 @@ section {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.4rem 0.6rem;
-  font-weight: 600;
+  font-weight: 700;
+  font-size: 1.05rem;
   color: var(--text-primary);
   margin-bottom: 0.6rem;
 }
